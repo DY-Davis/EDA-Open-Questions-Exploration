@@ -1,0 +1,26 @@
+{
+  "name": "baseline",
+  "area_um2": 171.304,
+  "delay_ps": 798.94,
+  "rtl_sha256": "2a714f9a2b8a61ca739f7ed48612e7714e16afcc7d5dd83bc72bb8f7a377d9f2",
+  "mapped_sha256": "6214f241200b1d1d9543c97e05174ec515e75e38a4796be8a4d4521a0e0b44a1",
+  "synth_seconds": 1.2450832670000125,
+  "rtl_proof": {
+    "valid": true,
+    "aig_gates": 377,
+    "bdd_nodes_allocated": 5397,
+    "aag_sha256": "de80e9d45b88026921f26d4567bacdedb51cced3ccd14cf84386be46a6c53c07",
+    "variable_order": "natural"
+  },
+  "rtl_proof_seconds": 0.4073726240000042,
+  "mapped_proof": {
+    "valid": true,
+    "aig_gates": 246,
+    "bdd_nodes_allocated": 16139,
+    "aag_sha256": "6fa80a7591de054a36c1cc0c8200da47bd3c82fbc6b7c5ef0d4526f0519b13bd",
+    "variable_order": "natural"
+  },
+  "mapped_proof_seconds": 0.8762885689999962,
+  "status": "verified",
+  "wall_seconds": 2.5955517709999754
+}

@@ -1,0 +1,26 @@
+{
+  "name": "carry.dadda_trim.direct12.b3",
+  "area_um2": 172.634,
+  "delay_ps": 430.34,
+  "rtl_sha256": "cc1be5ed0ea3b0b487b1afc7bdaf0c9a178a09315061d7ea53cd48c3ea127908",
+  "mapped_sha256": "368a1ee23163d78317a54f7223793030bad1a07523883713776ed79543fb347e",
+  "synth_seconds": 1.5137660099999835,
+  "rtl_proof": {
+    "valid": true,
+    "aig_gates": 259,
+    "bdd_nodes_allocated": 13126,
+    "aag_sha256": "7a0106d278f903dda5474a3b62552139c44d6ea6e4ae8c3ca8be65b8aac540de",
+    "variable_order": "natural"
+  },
+  "rtl_proof_seconds": 0.32440715500001716,
+  "mapped_proof": {
+    "valid": true,
+    "aig_gates": 231,
+    "bdd_nodes_allocated": 11598,
+    "aag_sha256": "76bee7e58e57a9e284e64c2162102e3eefc7438a56efdd149d5e58e49d9f2ccf",
+    "variable_order": "natural"
+  },
+  "mapped_proof_seconds": 1.0641386510000075,
+  "status": "verified",
+  "wall_seconds": 2.9591639799999996
+}

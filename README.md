@@ -1,12 +1,13 @@
 # EDA-Open-Questions-Exploration
 A repository about high-freedom self-exploration for EDA open questions based on agents
 
-## AIGER 安全验证器
+## 32 输入阈值电路自主探索
 
-给定同步硬件设计和选定的安全属性，验证器在资源预算内返回 `SAFE`、`UNSAFE` 或 `UNKNOWN`。安全结论附带对原始电路可检查的归纳不变式，不安全结论附带可在原始电路上重放的反例。
+设计一个纯组合电路，当且仅当 32 位输入中至少有 12 个 `1` 时输出 `1`。Agent 自主选择电路结构和探索路线，在统一的单元库、综合流程和时序约束下，与完整计数后比较的基线对照。
 
-- [工程说明、运行方法和证书格式](aiger-verifier/README.md)
-- [与固定 Berkeley ABC IC3/PDR 基线的完整对比](aiger-verifier/REPORT.md)
-- [基准输入、逐实例结果、证书及失败轨迹](aiger-verifier/evidence.zip)
+四轮探索评估了 56 个配置，55 个通过覆盖全部输入的组合形式等价检查。最终 4 个 Pareto 方案均通过 RTL 和映射网表复查。面积最小的方案相对基线减少 9.94% 的面积和 36.24% 的延迟。接近基线面积的直接判阈值方案将延迟降低 46.14%。
 
-在四个留出设计族的 24 个合成实例上，每个实例使用 1 秒墙钟预算和 128 MiB 地址空间上限。候选验证器通过证书检查的实例为 23 个，ABC 为 22 个。实验在 WSL2 上运行。
+- [工程说明与复现方法](threshold32/README.md)
+- [实验报告与面积、延迟对比](threshold32/REPORT.md)
+- [最终 RTL、映射网表和形式验证输入](threshold32/finalists/)
+- [完整实验归档](threshold32/evidence.zip)

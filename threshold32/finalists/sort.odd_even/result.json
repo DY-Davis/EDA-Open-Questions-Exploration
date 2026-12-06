@@ -1,0 +1,26 @@
+{
+  "name": "sort.odd_even",
+  "area_um2": 254.828,
+  "delay_ps": 410.64,
+  "rtl_sha256": "c9ae2c6abceb075d6dade142147bf822e129c0676bdf34955d8368575163f9f5",
+  "mapped_sha256": "0d064192b5b3672ffdc17f9b4ec8d42ea9f5700f7329623f2bdf89c15550ff0f",
+  "synth_seconds": 1.4281420190000063,
+  "rtl_proof": {
+    "valid": true,
+    "aig_gates": 275,
+    "bdd_nodes_allocated": 3682,
+    "aag_sha256": "8903d745f44f6b957fe970c79734801db16d387ea14eb4ff9e03be55790fff52",
+    "variable_order": "natural"
+  },
+  "rtl_proof_seconds": 0.25971768400000883,
+  "mapped_proof": {
+    "valid": true,
+    "aig_gates": 327,
+    "bdd_nodes_allocated": 4168,
+    "aag_sha256": "d480e8ea39ae1e818d48659d27d6bf47bc3bf9442cda18a6381d8c40b1832137",
+    "variable_order": "natural"
+  },
+  "mapped_proof_seconds": 0.90681681800001,
+  "status": "verified",
+  "wall_seconds": 2.6679370969999923
+}

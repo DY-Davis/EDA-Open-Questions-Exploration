@@ -1,0 +1,26 @@
+{
+  "name": "carry.wallace.parallel_carry",
+  "area_um2": 167.58,
+  "delay_ps": 497.4,
+  "rtl_sha256": "d54d28accdc5bff0e247c362f9112962704621d2a24c79cdaa2a059b75c846f6",
+  "mapped_sha256": "5dc22f15d0a407bd6ae35c1a44b28eabfd92da946897aead971f307270fa7d12",
+  "synth_seconds": 1.4893734780000045,
+  "rtl_proof": {
+    "valid": true,
+    "aig_gates": 239,
+    "bdd_nodes_allocated": 10645,
+    "aag_sha256": "1b4b22c0fc8d2bedd76e9805309731875290263ad99e96dfc4ac8041b0e8394b",
+    "variable_order": "natural"
+  },
+  "rtl_proof_seconds": 0.3047775779999995,
+  "mapped_proof": {
+    "valid": true,
+    "aig_gates": 226,
+    "bdd_nodes_allocated": 10230,
+    "aag_sha256": "f9c589d6abb3ed7dd766fce7204dda0863620cfcc0ee3981338c3d2518a1ec6a",
+    "variable_order": "natural"
+  },
+  "mapped_proof_seconds": 1.062530473999999,
+  "status": "verified",
+  "wall_seconds": 2.933816933999992
+}
