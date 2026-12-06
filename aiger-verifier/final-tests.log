@@ -1,0 +1,10 @@
+test_binary_delta_ascii_order_and_property_selection (__main__.VerificationTests.test_binary_delta_ascii_order_and_property_selection) ... {"event": "frontier", "depth": 0, "bdd_nodes": 2}
+ok
+test_cli_hash_binding_and_wall_limit (__main__.VerificationTests.test_cli_hash_binding_and_wall_limit) ... ok
+test_exhaustive_differential (__main__.VerificationTests.test_exhaustive_differential) ... ok
+test_invalid_certificates (__main__.VerificationTests.test_invalid_certificates) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.330s
+
+OK
